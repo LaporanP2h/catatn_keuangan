@@ -97,3 +97,9 @@ Versi awal ini menyimpan transaksi di localStorage perangkat/browser. Supabase b
 - Mode malam mengubah latar belakang halaman menjadi gelap.
 - Kartu, kolom, formulir, grafik, warna indikator, dan gaya glass tetap konsisten; tidak ikut berubah saat tema diganti.
 - Pada mode malam, judul dan teks header di area latar belakang dibuat terang agar terbaca.
+
+
+## V2.8
+- Menambahkan footer Copyright © tahun berjalan AHN.
+- Pengguna dapat menambah kategori khusus dari menu Profil > Atur kategori; kategori baru langsung tersedia untuk transaksi dan budget.
+- Penambahan kategori mendukung tombol Enter dan mencegah nama kategori duplikat (tidak membedakan huruf besar/kecil).
