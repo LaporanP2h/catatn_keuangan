@@ -211,3 +211,14 @@ html,body,#root{margin:0;min-height:100%;width:100%;background:#fbe8f2}
 .google-btn b{font-size:17px;color:#4285f4}
 .auth-message{font-size:11px;line-height:1.5;color:#b64d77;background:#fff0f5;padding:10px;border-radius:12px}
 .onboarding-card .tiny-note{font-size:9px;line-height:1.5;color:#9a8794;margin-top:13px}
+
+/* V2.1 — name-only onboarding; explicit high-contrast primary action */
+.onboarding-shell{min-height:100dvh;width:100%;display:flex;align-items:center;justify-content:center;padding:22px 18px;box-sizing:border-box;background:radial-gradient(ellipse at 50% 0%,#ffd4e8 0,transparent 52%),linear-gradient(160deg,#fff0f7,#f9e5f0 60%,#fdeef6)}
+.onboarding-card{width:100%;max-width:390px;box-sizing:border-box;padding:28px 23px 25px;border-radius:27px;background:rgba(255,255,255,.9);border:1px solid rgba(255,255,255,.98);box-shadow:0 15px 40px rgba(176,91,137,.14),inset 0 1px 0 #fff}
+.onboarding-brand{font-size:19px;font-weight:850;letter-spacing:-.5px;margin-bottom:30px;color:#bd4e86}
+.onboarding-card h1{font-size:26px;letter-spacing:-.8px;margin:7px 0 8px;color:#302431}
+.onboarding-card>.muted{font-size:12px;margin-bottom:18px;color:#8e7c8b}
+.onboarding-input{display:block;width:100%;box-sizing:border-box;margin:8px 0 12px;padding:14px 13px;border-radius:14px;background:#fff;border:1px solid #ead5e1;color:#382b36;font:inherit;font-size:13px;min-height:48px}
+.onboarding-card form{display:block;width:100%}
+.onboarding-card .onboarding-continue{display:flex!important;visibility:visible!important;opacity:1!important;position:relative!important;width:100%!important;min-height:49px!important;margin:12px 0 4px!important;padding:14px 18px!important;justify-content:center!important;align-items:center!important;gap:9px!important;border:0!important;border-radius:15px!important;background:linear-gradient(110deg,#ed75ad,#c94c8b)!important;color:#fff!important;font-size:14px!important;font-weight:750!important;box-shadow:0 7px 16px rgba(201,76,139,.25)!important;cursor:pointer}
+.onboarding-card .tiny-note{font-size:10px;line-height:1.5;color:#9a8794;margin-top:15px}

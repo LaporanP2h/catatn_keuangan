@@ -57,3 +57,21 @@ Versi awal ini menyimpan transaksi di localStorage perangkat/browser. Supabase b
 - Supabase Auth dikonfigurasi dengan persistSession, autoRefreshToken, dan localStorage.
 - Pengguna cukup login sekali pada browser/perangkat tersebut. Saat aplikasi ditutup lalu dibuka kembali, sesi akan dipulihkan otomatis.
 - Login ulang hanya diperlukan jika pengguna menekan Keluar, menghapus data browser/aplikasi, memakai browser/perangkat baru, atau sesi dicabut/berakhir.
+
+## V2.1 – Onboarding nama saja
+- Menghapus seluruh pilihan login email, pendaftaran akun, dan Google.
+- Pengguna hanya mengisi nama sekali pada perangkat/browser tersebut.
+- Tombol Lanjutkan diberi warna pink kontras, tinggi minimum, dan dipastikan terlihat.
+- Nama tersimpan di localStorage dan digunakan untuk sapaan beranda.
+
+## V2.2 – Fix ikon PWA saat build Vercel
+- File manifest, service worker, dan PNG ikon sekarang berada di folder `public/` karena Vite hanya menyalin aset publik dari folder tersebut ke hasil build `dist/`.
+- URL ikon tetap `/icons/...`; manifest `/manifest.webmanifest`; service worker `/sw.js`.
+- Cache service worker dinaikkan ke `ruanguang-pwa-v2` agar cache versi lama dibersihkan saat aktivasi.
+- Pastikan folder `public` ikut diunggah ke GitHub bersama file root.
+
+## V2.3 – Semua file di root GitHub (tanpa folder public)
+- Tidak perlu membuat atau mengunggah folder `public`.
+- Unggah file `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `manifest.webmanifest`, `sw.js`, dan `vite.config.js` langsung ke root repository.
+- `vite.config.js` menyalin file PWA dari root ke folder `dist` saat proses build Vercel, sehingga URL manifest, service worker, dan ikon tetap tersedia.
+- `index.html` menggunakan ikon root `/icon-192.png`.
