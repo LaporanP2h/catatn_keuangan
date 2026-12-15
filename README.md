@@ -119,3 +119,10 @@ Versi awal ini menyimpan transaksi di localStorage perangkat/browser. Supabase b
 ## V2.11
 - Navigasi bawah disembunyikan sementara saat form transaksi atau form budget terbuka agar tidak menutupi tombol Simpan.
 - Form modal mendapat ruang scroll dan safe-area bawah yang cukup di HP.
+
+
+## V2.12
+- Diagram pie pada halaman transaksi dan statistik sekarang membandingkan total pemasukan dengan total pengeluaran, bukan kategori pengeluaran.
+- Navigasi bawah selalu dirender ke document.body dan tidak di-unmount saat transaksi ditambahkan; posisinya menempel pada bawah viewport tanpa transform.
+- Navigasi disembunyikan hanya ketika modal transaksi/budget sedang terbuka, lalu tampil kembali tanpa dibuat ulang.
+- Cache PWA dinaikkan ke v6 agar browser HP mengambil file versi terbaru.

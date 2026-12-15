@@ -331,3 +331,12 @@ html, body, #root { min-height:100%; }
   overscroll-behavior:contain;
   padding-bottom:calc(28px + env(safe-area-inset-bottom))!important;
 }
+
+/* V2.12: persistent viewport-anchored navigation */
+.bottom-nav-portal{
+ position:fixed!important;left:0!important;right:0!important;bottom:0!important;
+ margin-left:auto!important;margin-right:auto!important;transform:none!important;
+ -webkit-transform:none!important;will-change:auto!important;
+ width:100%!important;max-width:430px!important;
+ z-index:2147483000!important;box-sizing:border-box!important;
+}
