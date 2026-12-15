@@ -2,7 +2,7 @@
 
 Aplikasi pencatatan keuangan pribadi berbasis React + Vite. Struktur file berada langsung di root repository.
 
-## Fitur V1
+## Fitur V1.1\n- Data awal benar-benar kosong; tidak ada saldo atau transaksi contoh.\n- Pengguna memasukkan saldo awal sendiri.\n- Pengguna dapat menambah/menghapus akun dan kategori.\n- Tersedia reset seluruh data.\n\n## Fitur V1
 - Tampilan mobile-first, navigasi bawah, tombol catat cepat.\n- Logo SVG khusus pada header, favicon browser, dan ikon tab iPhone.
 - Tema Pink Soft, Lavender, Mint, Ocean, Cream, dan mode malam.
 - Form transaksi dengan efek glassmorphism.
