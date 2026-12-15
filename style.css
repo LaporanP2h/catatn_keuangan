@@ -322,3 +322,12 @@ html, body, #root { min-height:100%; }
   -webkit-transform:translate3d(-50%,0,0)!important;
   will-change:transform;
 }
+
+/* V2.11: prevent fixed bottom navigation from covering modal action buttons */
+.overlay{z-index:2147483001!important}
+.sheet{
+  max-height:calc(100dvh - env(safe-area-inset-top) - 12px)!important;
+  overflow-y:auto!important;
+  overscroll-behavior:contain;
+  padding-bottom:calc(28px + env(safe-area-inset-bottom))!important;
+}

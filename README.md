@@ -114,3 +114,8 @@ Versi awal ini menyimpan transaksi di localStorage perangkat/browser. Supabase b
 ## V2.10
 - Bottom navigation dirender melalui React portal langsung ke document.body agar tidak terpengaruh overflow/position/scroll container aplikasi pada browser HP.
 - Posisi navigasi dikunci ke viewport bawah dengan safe-area iPhone.
+
+
+## V2.11
+- Navigasi bawah disembunyikan sementara saat form transaksi atau form budget terbuka agar tidak menutupi tombol Simpan.
+- Form modal mendapat ruang scroll dan safe-area bawah yang cukup di HP.
