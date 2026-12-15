@@ -75,3 +75,11 @@ Versi awal ini menyimpan transaksi di localStorage perangkat/browser. Supabase b
 - Unggah file `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `manifest.webmanifest`, `sw.js`, dan `vite.config.js` langsung ke root repository.
 - `vite.config.js` menyalin file PWA dari root ke folder `dist` saat proses build Vercel, sehingga URL manifest, service worker, dan ikon tetap tersedia.
 - `index.html` menggunakan ikon root `/icon-192.png`.
+
+## V2.4 – Pengalaman mobile, profil, reset dan statistik
+- Zoom halaman dinonaktifkan pada viewport HP (pinch zoom dan skala browser).
+- Perbaikan halaman Profil/Pengaturan: menghapus referensi sisa autentikasi yang tidak dipakai setelah aplikasi beralih ke mode nama lokal; ini mencegah halaman putih.
+- Tombol Reset Data menghapus transaksi, budget, saldo awal, akun, dan kategori lalu mengembalikan akun/kategori default. Nama profil dan tema tetap tersimpan.
+- Pengguna dapat menghapus transaksi yang salah input dari daftar transaksi, dengan konfirmasi sebelum dihapus.
+- Statistik menampilkan diagram donat/pie per kategori dan diagram kolom pemasukan vs pengeluaran per hari. Menu Statistik tersedia dari shortcut beranda.
+- Grafik hanya menampilkan data yang benar-benar dimasukkan; tidak ada data contoh.

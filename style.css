@@ -222,3 +222,14 @@ html,body,#root{margin:0;min-height:100%;width:100%;background:#fbe8f2}
 .onboarding-card form{display:block;width:100%}
 .onboarding-card .onboarding-continue{display:flex!important;visibility:visible!important;opacity:1!important;position:relative!important;width:100%!important;min-height:49px!important;margin:12px 0 4px!important;padding:14px 18px!important;justify-content:center!important;align-items:center!important;gap:9px!important;border:0!important;border-radius:15px!important;background:linear-gradient(110deg,#ed75ad,#c94c8b)!important;color:#fff!important;font-size:14px!important;font-weight:750!important;box-shadow:0 7px 16px rgba(201,76,139,.25)!important;cursor:pointer}
 .onboarding-card .tiny-note{font-size:10px;line-height:1.5;color:#9a8794;margin-top:15px}
+
+/* V2.4 mobile interaction, charts and profile repair */
+html,body,#root,.app{touch-action:pan-y!important;overscroll-behavior-y:contain}
+button,a,input,select{touch-action:manipulation}
+input,select,textarea{font-size:16px}
+.column-chart{height:220px;width:100%;margin-top:10px}
+.tx-amount{display:flex;align-items:center;gap:7px}
+.tx-amount button{width:29px;height:29px;display:grid;place-items:center;border:1px solid rgba(215,90,145,.18);border-radius:10px;background:rgba(255,255,255,.72);color:#cf4e8d}
+.tx-amount button:active{transform:scale(.94)}
+.danger-outline{margin-top:8px}
+.settings-amount{margin-top:9px}
