@@ -340,3 +340,17 @@ html, body, #root { min-height:100%; }
  width:100%!important;max-width:430px!important;
  z-index:2147483000!important;box-sizing:border-box!important;
 }
+
+/* V2.13: follow the mobile visual viewport, including browser chrome and keyboard changes */
+.bottom-nav-portal{
+ position:fixed!important;
+ top:auto!important;
+ bottom:var(--catatan-vv-bottom,0px)!important;
+ left:0!important;right:0!important;
+ margin-left:auto!important;margin-right:auto!important;
+ transform:none!important;-webkit-transform:none!important;
+ width:100%!important;max-width:430px!important;
+ z-index:2147483000!important;
+ box-sizing:border-box!important;
+ will-change:auto!important;
+}

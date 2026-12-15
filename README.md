@@ -126,3 +126,9 @@ Versi awal ini menyimpan transaksi di localStorage perangkat/browser. Supabase b
 - Navigasi bawah selalu dirender ke document.body dan tidak di-unmount saat transaksi ditambahkan; posisinya menempel pada bawah viewport tanpa transform.
 - Navigasi disembunyikan hanya ketika modal transaksi/budget sedang terbuka, lalu tampil kembali tanpa dibuat ulang.
 - Cache PWA dinaikkan ke v6 agar browser HP mengambil file versi terbaru.
+
+
+## V2.13
+- Navigasi bawah tetap dirender sebagai portal di document.body, terpisah dari area scroll aplikasi.
+- Posisi bawah disinkronkan dengan Visual Viewport API pada HP melalui event scroll/resize, sehingga mengikuti viewport yang benar ketika browser toolbar/keyboard berubah.
+- Cache PWA dinaikkan ke v7 untuk memastikan file baru dimuat.
