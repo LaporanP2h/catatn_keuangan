@@ -1,0 +1,23 @@
+# Keuangan Pribadi — Mobile First
+
+Aplikasi pencatatan keuangan pribadi berbasis React + Vite. Struktur file berada langsung di root repository.
+
+## Fitur V1
+- Tampilan mobile-first, navigasi bawah, tombol catat cepat.\n- Logo SVG khusus pada header, favicon browser, dan ikon tab iPhone.
+- Tema Pink Soft, Lavender, Mint, Ocean, Cream, dan mode malam.
+- Form transaksi dengan efek glassmorphism.
+- Catat pemasukan/pengeluaran, kategori, tanggal, dan sumber dana.
+- Ringkasan saldo, arus kas, statistik kategori, pencarian dan hapus transaksi.
+- Ekspor transaksi ke CSV.
+- Penyimpanan lokal browser pada versi awal.
+
+## Jalankan lokal
+1. `npm install`
+2. Salin `.env.example` menjadi `.env` jika akan menghubungkan Supabase.
+3. `npm run dev`
+
+## Deploy Vercel
+Import repository GitHub ke Vercel. Framework: Vite. Build command: `npm run build`. Output directory: `dist`.
+
+## Catatan sinkronisasi
+Versi awal ini menyimpan transaksi di localStorage perangkat/browser. Supabase belum diaktifkan. Untuk sinkronisasi lintas perangkat, siapkan project Supabase, autentikasi, tabel transaksi, dan Row Level Security sebelum menyimpan data keuangan asli. Jangan pernah menaruh service_role key di frontend.
