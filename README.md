@@ -21,3 +21,11 @@ Import repository GitHub ke Vercel. Framework: Vite. Build command: `npm run bui
 
 ## Catatan sinkronisasi
 Versi awal ini menyimpan transaksi di localStorage perangkat/browser. Supabase belum diaktifkan. Untuk sinkronisasi lintas perangkat, siapkan project Supabase, autentikasi, tabel transaksi, dan Row Level Security sebelum menyimpan data keuangan asli. Jangan pernah menaruh service_role key di frontend.
+
+## Pembaruan V1.2
+- Logo inline SVG agar tidak bergantung pada path eksternal.
+- Grafik arus kas harian memakai transaksi aktual bulan berjalan.
+- Budget bulanan per kategori dengan peringatan pada 80% dan status melewati batas pada 100%.
+
+## Pembaruan V1.3
+- Logo gambar di header dihilangkan dan diganti wordmark RuangUang dengan monogram huruf K dan tagline singkat.
