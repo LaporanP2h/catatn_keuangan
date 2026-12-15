@@ -29,3 +29,8 @@ Versi awal ini menyimpan transaksi di localStorage perangkat/browser. Supabase b
 
 ## Pembaruan V1.3
 - Logo gambar di header dihilangkan dan diganti wordmark RuangUang dengan monogram huruf K dan tagline singkat.
+
+## Pembaruan desain V1.4
+- Header wordmark sederhana, tanpa logo gambar.
+- Dashboard mengikuti referensi Pink Glass: tiga ringkasan, shortcut, tren harian 7 hari, dan panel transaksi.
+- Tampilan budget menampilkan total, realisasi, sisa, serta progress kategori.
