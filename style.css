@@ -310,3 +310,15 @@ html, body, #root { min-height:100%; }
   box-sizing:border-box!important;
 }
 .app main { padding-bottom:125px!important; }
+
+/* V2.10: navigation rendered directly under document.body to avoid mobile scroll containers */
+.bottom-nav-portal{
+  position:fixed!important;
+  left:50%!important;right:auto!important;bottom:0!important;
+  transform:translate3d(-50%,0,0)!important;
+  width:min(100%,430px)!important;max-width:430px!important;
+  z-index:2147483000!important;box-sizing:border-box!important;
+  padding-bottom:calc(9px + env(safe-area-inset-bottom))!important;
+  -webkit-transform:translate3d(-50%,0,0)!important;
+  will-change:transform;
+}

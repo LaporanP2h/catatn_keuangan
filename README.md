@@ -109,3 +109,8 @@ Versi awal ini menyimpan transaksi di localStorage perangkat/browser. Supabase b
 - Kolom nominal menggunakan input angka biasa tanpa pemformatan otomatis saat mengetik.
 - Perbaikan parser nominal agar angka tetap dapat disimpan dengan benar.
 - Navigasi bawah dipaksa fixed pada viewport dan tidak ikut bergeser saat halaman discroll.
+
+
+## V2.10
+- Bottom navigation dirender melalui React portal langsung ke document.body agar tidak terpengaruh overflow/position/scroll container aplikasi pada browser HP.
+- Posisi navigasi dikunci ke viewport bawah dengan safe-area iPhone.
