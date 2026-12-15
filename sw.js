@@ -1,4 +1,4 @@
-const CACHE_NAME = "ruanguang-pwa-v3";
+const CACHE_NAME = "catatan-keuangan-pwa-v5";
 const APP_SHELL = [
   "/",
   "/index.html",
@@ -13,7 +13,7 @@ self.addEventListener("install", event => {
 });
 self.addEventListener("activate", event => {
   event.waitUntil(caches.keys().then(keys => Promise.all(
-    keys.filter(key => key.startsWith("ruanguang-pwa-") && key !== CACHE_NAME).map(key => caches.delete(key))
+    keys.filter(key => key.startsWith("catatan-keuangan-pwa-") && key !== CACHE_NAME).map(key => caches.delete(key))
   )));
   self.clients.claim();
 });

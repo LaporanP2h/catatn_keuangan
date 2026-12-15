@@ -83,3 +83,17 @@ Versi awal ini menyimpan transaksi di localStorage perangkat/browser. Supabase b
 - Pengguna dapat menghapus transaksi yang salah input dari daftar transaksi, dengan konfirmasi sebelum dihapus.
 - Statistik menampilkan diagram donat/pie per kategori dan diagram kolom pemasukan vs pengeluaran per hari. Menu Statistik tersedia dari shortcut beranda.
 - Grafik hanya menampilkan data yang benar-benar dimasukkan; tidak ada data contoh.
+
+## V2.5 – Catatan Keuangan
+- Nama aplikasi dan nama yang tampil saat instalasi diganti menjadi Catatan Keuangan (nama pendek: Catatan).
+- Navigasi bawah dipastikan fixed/sticky di layar dan tetap terlihat saat halaman digulir.
+- Teks Total Saldo, nominal saldo, dan ringkasan pada kartu saldo dibuat hitam gelap agar lebih terbaca di latar pink.
+- Input nominal transaksi memakai pemisah ribuan otomatis format Indonesia: 9000000 tampil sebagai 9.000.000; nilai numerik bersih tetap disimpan untuk perhitungan.
+- Beranda kini memiliki diagram pie/donut bulat pengeluaran per kategori, selain tren harian. Diagram terisi dari transaksi yang dicatat.
+- Cache service worker diperbarui untuk memaksa perangkat mengambil aset versi baru setelah deploy.
+
+## V2.6 – Tema hanya mengubah background
+- Pilihan Pink, Lilac, Mint, Blue, Cream hanya mengubah latar belakang halaman aplikasi.
+- Mode malam mengubah latar belakang halaman menjadi gelap.
+- Kartu, kolom, formulir, grafik, warna indikator, dan gaya glass tetap konsisten; tidak ikut berubah saat tema diganti.
+- Pada mode malam, judul dan teks header di area latar belakang dibuat terang agar terbaca.

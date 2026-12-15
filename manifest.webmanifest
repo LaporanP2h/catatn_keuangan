@@ -1,7 +1,7 @@
 {
   "id": "/",
-  "name": "RuangUang – Keuangan Pribadi",
-  "short_name": "RuangUang",
+  "name": "Catatan Keuangan",
+  "short_name": "Catatan",
   "description": "Catat dan kelola keuangan pribadimu.",
   "start_url": "/",
   "scope": "/",
