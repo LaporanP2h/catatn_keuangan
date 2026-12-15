@@ -52,3 +52,8 @@ Versi awal ini menyimpan transaksi di localStorage perangkat/browser. Supabase b
 - Layout mobile-first dengan lebar maksimum 430px, spacing, kartu saldo, ringkasan tiga kolom, menu 4x2, panel tren, dan bottom nav diselaraskan ke referensi.
 - Kartu saldo pink gradient dengan teks putih dan wallet badge agar tetap kontras.
 - Desktop menampilkan kanvas ponsel terpusat, bukan merentangkan UI ponsel.
+
+## Sesi login tetap tersimpan
+- Supabase Auth dikonfigurasi dengan persistSession, autoRefreshToken, dan localStorage.
+- Pengguna cukup login sekali pada browser/perangkat tersebut. Saat aplikasi ditutup lalu dibuka kembali, sesi akan dipulihkan otomatis.
+- Login ulang hanya diperlukan jika pengguna menekan Keluar, menghapus data browser/aplikasi, memakai browser/perangkat baru, atau sesi dicabut/berakhir.

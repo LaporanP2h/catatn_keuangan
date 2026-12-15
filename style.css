@@ -197,3 +197,17 @@ html,body,#root{margin:0;min-height:100%;width:100%;background:#fbe8f2}
 .transaction-stat{grid-template-columns:42% 1fr!important}.budget-total{font-size:24px!important}.budget-card{padding:14px 15px!important}
 @media(min-width:600px){body{background:#f4dfe9!important}.app{min-height:100vh!important;box-shadow:0 0 50px rgba(155,82,124,.13)}}
 @media(max-width:370px){.app main{padding-left:12px!important;padding-right:12px!important}.welcome h1{font-size:21px!important}.balance-card h2{font-size:25px!important}.shortcut-grid{gap:6px!important}.shortcut-grid button{height:73px!important;min-height:73px!important;font-size:8px!important}.summary-trio{gap:5px!important}}
+
+.onboarding-shell{min-height:100dvh;display:flex;align-items:center;justify-content:center;padding:24px 18px;box-sizing:border-box;background:radial-gradient(ellipse at 50% 0%,#ffd4e8 0,transparent 52%),linear-gradient(160deg,#fff0f7,#f9e5f0 60%,#fdeef6)}
+.onboarding-card{width:100%;max-width:390px;box-sizing:border-box;padding:27px 22px;border-radius:27px;background:rgba(255,255,255,.78);border:1px solid rgba(255,255,255,.95);box-shadow:0 15px 40px rgba(176,91,137,.14),inset 0 1px 0 #fff;backdrop-filter:blur(24px)}
+.onboarding-brand{font-size:19px;font-weight:850;letter-spacing:-.5px;margin-bottom:30px;color:#bd4e86}
+.onboarding-card h1{font-size:26px;letter-spacing:-.8px;margin:7px 0 8px;color:#302431}
+.onboarding-card>.muted{font-size:12px;margin-bottom:17px}
+.onboarding-input{width:100%;box-sizing:border-box;margin:7px 0;padding:14px 13px;border-radius:14px;background:rgba(255,255,255,.85);border:1px solid #f0d9e5;color:#382b36}
+.onboarding-card .save-btn{width:100%;margin:10px 0 8px;justify-content:center}
+.onboarding-card .outline-btn,.onboarding-card .google-btn{width:100%;margin:5px 0;justify-content:center}
+.onboarding-divider{text-align:center;font-size:10px;color:#a28d9b;margin:14px 0 9px}
+.google-btn{display:flex;align-items:center;gap:10px;padding:12px;border:1px solid #eadde5;border-radius:14px;background:#fff;color:#413641;font:inherit;font-size:12px;font-weight:650}
+.google-btn b{font-size:17px;color:#4285f4}
+.auth-message{font-size:11px;line-height:1.5;color:#b64d77;background:#fff0f5;padding:10px;border-radius:12px}
+.onboarding-card .tiny-note{font-size:9px;line-height:1.5;color:#9a8794;margin-top:13px}
