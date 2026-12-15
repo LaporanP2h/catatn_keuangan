@@ -103,3 +103,9 @@ Versi awal ini menyimpan transaksi di localStorage perangkat/browser. Supabase b
 - Menambahkan footer Copyright © tahun berjalan AHN.
 - Pengguna dapat menambah kategori khusus dari menu Profil > Atur kategori; kategori baru langsung tersedia untuk transaksi dan budget.
 - Penambahan kategori mendukung tombol Enter dan mencegah nama kategori duplikat (tidak membedakan huruf besar/kecil).
+
+
+## V2.9
+- Kolom nominal menggunakan input angka biasa tanpa pemformatan otomatis saat mengetik.
+- Perbaikan parser nominal agar angka tetap dapat disimpan dengan benar.
+- Navigasi bawah dipaksa fixed pada viewport dan tidak ikut bergeser saat halaman discroll.

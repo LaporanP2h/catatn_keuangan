@@ -294,3 +294,19 @@ input,select,textarea{font-size:16px}
 
 /* V2.8 footer credit */
 .app-copyright{padding:18px 16px 110px;text-align:center;font-size:11px;letter-spacing:.08em;color:var(--muted,#8b8490);opacity:.85}.app-copyright strong{font-weight:800;color:inherit}
+
+/* V2.9: plain numeric typing and viewport-pinned bottom navigation */
+html, body, #root { min-height:100%; }
+.app { transform:none!important; filter:none!important; perspective:none!important; }
+.app .bottom-nav {
+  position:fixed!important;
+  z-index:9999!important;
+  left:50%!important;
+  right:auto!important;
+  bottom:0!important;
+  transform:translateX(-50%)!important;
+  width:100%!important;
+  max-width:430px!important;
+  box-sizing:border-box!important;
+}
+.app main { padding-bottom:125px!important; }
