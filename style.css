@@ -27,3 +27,100 @@
 .app[data-theme=pink] .bottom-nav{background:rgba(255,249,252,.88);border-top:1px solid rgba(255,255,255,.95);box-shadow:0 -5px 22px rgba(181,91,137,.08)}
 .app[data-theme=pink] .fab{background:linear-gradient(120deg,#ed82b5,#c64f8b);box-shadow:0 8px 22px rgba(198,79,139,.3)}
 @media(max-width:390px){.summary-trio{gap:6px}.summary-trio .stat-card{padding:10px 7px}.shortcut-grid{gap:6px}.shortcut-grid button{font-size:9px;min-height:72px}}
+
+/* ===== RuangUang Pink Glass: reference-matched mobile UI ===== */
+.app[data-theme=pink]{
+ --bg:#fbeaf3;--surface:rgba(255,255,255,.66);--surface2:rgba(255,250,253,.88);
+ --text:#241b25;--muted:#8e7c8b;--accent:#ed5b9d;--accent2:#d83d88;--soft:#f9dce9;
+ background:radial-gradient(ellipse at 45% 0%,#ffd9eb 0,transparent 50%),linear-gradient(160deg,#fff0f7 0%,#f9e5f0 60%,#fceef6 100%);
+}
+.app[data-theme=pink] .glass{
+ background:linear-gradient(145deg,rgba(255,255,255,.82),rgba(255,245,250,.62));
+ border:1px solid rgba(255,255,255,.94);
+ box-shadow:0 8px 22px rgba(176,91,137,.11),inset 0 1px 0 rgba(255,255,255,.98),inset 0 -1px 0 rgba(232,178,207,.13);
+ backdrop-filter:blur(24px) saturate(1.2);-webkit-backdrop-filter:blur(24px) saturate(1.2);
+}
+.topbar{height:65px;padding:0 18px}
+.brand-wordmark{gap:0}
+.wordmark-symbol{display:none}
+.brand-wordmark b{font-size:17px;font-weight:800;letter-spacing:-.55px}
+.brand-wordmark small{font-size:10px}
+.app main{max-width:620px;padding:7px 16px 118px}
+.welcome{align-items:center;margin:15px 2px 18px}
+.welcome .greeting-kicker{font-size:15px;color:var(--text);margin-bottom:2px}
+.welcome h1{font-size:24px;font-weight:800;letter-spacing:-.8px;margin-bottom:5px}
+.welcome .muted{font-size:11px}
+.date-pill{font-size:10px;background:rgba(255,255,255,.58);border:1px solid rgba(255,255,255,.8)}
+.balance-card{min-height:151px;padding:20px 21px;border-radius:25px;background:linear-gradient(125deg,#f3a0c8 0%,#e56ba9 52%,#c85a91 100%);box-shadow:0 13px 26px rgba(204,85,146,.22);position:relative}
+.balance-head{font-size:12px;font-weight:700;max-width:72%}
+.balance-card h2{font-size:31px;margin:12px 0 16px;letter-spacing:-1px}
+.balance-foot{font-size:9px;opacity:.95;gap:13px;max-width:76%}
+.balance-wallet{position:absolute;right:22px;top:42px;color:rgba(255,255,255,.92);padding:11px;width:63px;height:63px;border-radius:21px;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.48);filter:drop-shadow(0 4px 7px rgba(130,48,91,.13))}
+.summary-trio{gap:7px;margin:10px 0 13px}
+.summary-trio .stat-card{padding:11px 8px;border-radius:18px;text-align:center}
+.summary-trio .stat-icon{margin:0 auto;width:29px;height:29px;border-radius:50%;box-shadow:0 2px 7px rgba(80,40,60,.08)}
+.summary-trio .stat-card small{font-size:9px;margin:5px 0 3px}
+.summary-trio .stat-card b{font-size:clamp(9px,2.6vw,12px);font-weight:800}
+.shortcut-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:13px 0 15px}
+.shortcut-grid button{min-height:78px;border-radius:19px;font-size:10px;font-weight:600;gap:5px}
+.shortcut-icon{width:35px;height:35px;border-radius:13px;background:linear-gradient(145deg,#fff,#f8dce9);box-shadow:0 3px 9px rgba(190,93,144,.12);color:#dc5797}
+.shortcut-grid button:nth-child(4n+2) .shortcut-icon{color:#a56bd2}
+.shortcut-grid button:nth-child(4n+3) .shortcut-icon{color:#d99a3e}
+.shortcut-grid button:nth-child(4n) .shortcut-icon{color:#8b70bd}
+.panel{padding:15px 16px;margin:11px 0;border-radius:22px}
+.section-head h3,.panel h3{font-size:14px;font-weight:800;letter-spacing:-.2px}
+.section-head .muted{font-size:10px}
+.chart{height:175px;margin:8px 0 3px}
+.legend{font-size:9px}
+.tx-item{padding:10px 0;gap:10px}
+.tx-icon{width:39px;height:39px;border-radius:50%;box-shadow:0 3px 9px rgba(170,86,135,.09)}
+.tx-info b{font-size:11px;font-weight:800}
+.tx-info small{font-size:9px}
+.tx-amount b{font-size:11px}
+.bottom-nav{
+ left:50%;right:auto;transform:translateX(-50%);width:min(100%,620px);
+ display:grid;grid-template-columns:1fr 1fr 58px 1fr 1fr;align-items:center;
+ padding:8px 10px calc(8px + env(safe-area-inset-bottom));
+ border:1px solid rgba(255,255,255,.96);border-bottom:0;
+ border-radius:23px 23px 0 0;background:rgba(255,250,253,.91);
+ box-shadow:0 -6px 24px rgba(182,88,137,.12);backdrop-filter:blur(24px);
+}
+.bottom-nav button{font-size:9px;gap:3px;padding:3px 2px}
+.bottom-nav button svg{width:19px;height:19px}
+.bottom-nav button.active{color:#d83d88}
+.bottom-nav .nav-add{width:51px;height:51px;justify-self:center;align-self:center;border-radius:50%;background:linear-gradient(145deg,#f17bb4,#d73e8d);color:white;box-shadow:0 6px 15px rgba(205,61,137,.32);margin-top:-18px;border:3px solid rgba(255,255,255,.86)}
+.bottom-nav .nav-add svg{width:25px;height:25px}
+.fab{display:none}
+.page-title h1{font-size:25px;font-weight:800}
+.segmented{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:4px;border-radius:25px;margin:12px 0}
+.segmented button{border:0;background:transparent;border-radius:22px;padding:10px 5px;color:var(--text);font:inherit;font-size:11px}
+.segmented button.active{color:#fff;background:linear-gradient(110deg,#f07bb5,#d94391);box-shadow:0 4px 10px rgba(208,61,139,.22)}
+.search{border-radius:24px;height:45px}
+.transaction-stat{display:grid;grid-template-columns:42% 1fr;gap:5px;align-items:center}
+.transaction-stat .pie-wrap{height:150px}
+.category-legend{display:flex;flex-direction:column;gap:13px}
+.category-legend>div{display:grid;grid-template-columns:9px 1fr auto;align-items:center;gap:6px;font-size:10px;min-width:0}
+.category-legend b{font-size:10px}
+.budget-total{font-size:24px;font-weight:800}
+.budget-card .section-head{margin-bottom:8px}
+.budget-card .budget-numbers{margin:10px 0 7px}
+.budget-card .budget-numbers b{font-size:12px}
+.budget-card .budget-numbers span{font-size:11px;font-weight:800;color:var(--text)}
+.budget-card .budget-alert{font-size:10px}
+.feature-coming{text-align:center;padding:28px 20px}
+.feature-icon{width:54px;height:54px;border-radius:18px;margin:0 auto 12px;display:grid;place-items:center;background:var(--soft);color:var(--accent2)}
+.feature-coming h3{font-size:16px}
+@media(min-width:700px){
+ .app main{padding-top:18px}
+ .bottom-nav{bottom:0}
+}
+@media(max-width:380px){
+ .welcome h1{font-size:21px}
+ .summary-trio{gap:5px}
+ .summary-trio .stat-card{padding:9px 5px}
+ .summary-trio .stat-card b{font-size:9px}
+ .shortcut-grid{gap:6px}
+ .shortcut-grid button{min-height:72px;font-size:9px}
+ .balance-card h2{font-size:27px}
+ .balance-wallet{right:15px;width:56px;height:56px}
+}

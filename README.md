@@ -34,3 +34,10 @@ Versi awal ini menyimpan transaksi di localStorage perangkat/browser. Supabase b
 - Header wordmark sederhana, tanpa logo gambar.
 - Dashboard mengikuti referensi Pink Glass: tiga ringkasan, shortcut, tren harian 7 hari, dan panel transaksi.
 - Tampilan budget menampilkan total, realisasi, sisa, serta progress kategori.
+
+## Ikon instalasi PWA
+- Manifest PWA dengan nama RuangUang.
+- Ikon PNG 192x192, 512x512, dan versi maskable.
+- Apple touch icon dan metadata layar utama iPhone.
+- Service worker untuk app shell dan cache aset.
+- Pastikan deploy melalui HTTPS (Vercel sudah menyediakan HTTPS). Setelah deploy, refresh situs lalu pilih "Add to Home Screen" / "Install app". Jika ikon lama masih muncul, hapus shortcut lama lalu pasang ulang.
