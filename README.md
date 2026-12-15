@@ -41,3 +41,14 @@ Versi awal ini menyimpan transaksi di localStorage perangkat/browser. Supabase b
 - Apple touch icon dan metadata layar utama iPhone.
 - Service worker untuk app shell dan cache aset.
 - Pastikan deploy melalui HTTPS (Vercel sudah menyediakan HTTPS). Setelah deploy, refresh situs lalu pilih "Add to Home Screen" / "Install app". Jika ikon lama masih muncul, hapus shortcut lama lalu pasang ulang.
+
+## Pembaruan V1.7 – Koreksi tampilan sesuai referensi
+- Kanvas aplikasi dibatasi ke lebar ponsel 430px agar preview desktop tidak membuat komponen melebar.
+- Kartu saldo pink diberi prioritas background gradient dan teks putih agar tidak tertimpa efek glass putih.
+- Grafik saat belum ada transaksi menampilkan empty state terdesain, bukan bidang kosong.
+- Navigasi bawah mengikuti lebar kanvas aplikasi.
+
+## V1.8 – Rebuild visual
+- Layout mobile-first dengan lebar maksimum 430px, spacing, kartu saldo, ringkasan tiga kolom, menu 4x2, panel tren, dan bottom nav diselaraskan ke referensi.
+- Kartu saldo pink gradient dengan teks putih dan wallet badge agar tetap kontras.
+- Desktop menampilkan kanvas ponsel terpusat, bukan merentangkan UI ponsel.
